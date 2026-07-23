@@ -11,8 +11,8 @@
 ![Typing_SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C7E&width=435&lines=C%2B%2B+Developer;C+Programmer;Space+Enthusiast;Exoplanet+Explorer)
 
 <!-- 3. STAT BADGES -->
-![GitHub followers](https://img.shields.io/github/followers/dwivedi-pd?style=flat-square&color=FF6B6B)
-![GitHub User's stars](https://img.shields.io/github/stars/dwivedi-pd?style=flat-square&color=FFBE0B)
+[![GitHub followers](https://img.shields.io/github/followers/dwivedipriyanka2005-prog?style=flat-square&color=FF6B6B)](https://github.com/dwivedipriyanka2005-prog)
+[![GitHub User's stars](https://img.shields.io/github/stars/dwivedipriyanka2005-prog?style=flat-square&color=FFBE0B)](https://github.com/dwivedipriyanka2005-prog)
 
 <p align="center">
   <strong>C/C++ Developer and Space Enthusiast passionate about exploring the universe through code.</strong>
@@ -33,5 +33,4 @@
 - **Physics & Coding:** Interested in using programming to simulate or analyze astronomical data.
 
 ## 👾 Contribution Graph
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dwivedi-pd&theme=react-dark)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dwivedipriyanka2005-prog&theme=react-dark)](https://github.com/dwivedipriyanka2005-prog)
