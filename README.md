@@ -24,7 +24,7 @@
 
 ## ⚙️ My Tech Stack
 
-- **Languages:** C, C++
+- **Languages:** C, C++,dsa,python
 - **Tools:** Git, GitHub, VS Code
 
 ## 🪐 Space & Astronomy Interests
